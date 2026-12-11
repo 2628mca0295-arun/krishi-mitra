@@ -1,0 +1,52 @@
+# =========================
+# Android / Gradle / Kotlin
+# =========================
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+local.properties
+/.idea/
+*.hprof
+.cxx/
+.externalNativeBuild/
+/build/
+/app/build/
+build/
+captures/
+
+# Keystores & secrets (never push)
+*.jks
+*.keystore
+
+# =========================
+# Web App (krishimitra-web)
+# =========================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment & Firebase local cache
+.env
+.env.local
+.env.production
+.env.*.local
+.env.*
+!.env.example
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db

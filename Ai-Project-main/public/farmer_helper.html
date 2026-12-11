@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Farmer Helper</title>
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/10/19/05/20261019054746-9LC33UDE.js" defer></script>
+
+<script>
+    window.addEventListener("load", function () {
+        const checkBotpress = setInterval(function () {
+            if (window.botpress && typeof window.botpress.open === "function") {
+                clearInterval(checkBotpress);
+                window.botpress.open();
+            }
+        }, 300);
+    });
+</script>
+
+</body>
+</html>

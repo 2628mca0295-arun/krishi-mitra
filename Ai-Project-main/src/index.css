@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter Tight', system-ui, -apple-system, sans-serif;
+    color: #0f2a1d;
+  }
+}
+
+/* Matches res/drawable/bg.xml */
+.km-bg {
+  background: linear-gradient(180deg, #f7fff8 0%, #f0fff4 50%, #e8fceb 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.km-bg::before {
+  content: '';
+  position: absolute;
+  top: -150px;
+  left: -110px;
+  width: 320px;
+  height: 320px;
+  border-radius: 9999px;
+  background: #d9fbe1;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.km-bg::after {
+  content: '';
+  position: absolute;
+  top: 100px;
+  right: -130px;
+  width: 260px;
+  height: 260px;
+  border-radius: 9999px;
+  background: #ecfff0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Matches res/drawable/bg_gradient_button.xml */
+.km-gradient-btn {
+  background: linear-gradient(90deg, #7cff6b 0%, #28d84a 50%, #00c853 100%);
+}
+
+/* Chatbot floating animation from MainActivity.kt */
+@keyframes botFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.animate-bot-float {
+  animation: botFloat 4s ease-in-out infinite;
+}
+
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-28px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-field-enter {
+  animation: fadeSlideDown 0.65s cubic-bezier(0.22, 1.25, 0.36, 1) both;
+}
+
+@keyframes splashLogo {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splashSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-splash-logo {
+  animation: splashLogo 0.8s ease-out both;
+}
+
+.animate-splash-name {
+  animation: splashSlideUp 0.7s ease-out 0.45s both;
+}
+
+.animate-splash-tagline {
+  animation: splashSlideUp 0.6s ease-in-out 0.85s both;
+}
